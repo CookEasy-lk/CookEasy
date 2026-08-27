@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2a5a43" />
+      <stop offset="100%" stop-color="#113322" />
+    </radialGradient>
+    <radialGradient id="plateGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#3d2817" />
+      <stop offset="70%" stop-color="#24140a" />
+      <stop offset="100%" stop-color="#120904" />
+    </radialGradient>
+    <radialGradient id="fishGlow" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#4a3728" />
+      <stop offset="60%" stop-color="#2b1a11" />
+      <stop offset="100%" stop-color="#150a04" />
+    </radialGradient>
+    <linearGradient id="gorakaGlaze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#221109" />
+      <stop offset="50%" stop-color="#441a0e" />
+      <stop offset="100%" stop-color="#120803" />
+    </linearGradient>
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="15" stdDeviation="15" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="600" height="450" rx="24" fill="url(#bgGrad)" />
+  
+  <!-- Subtle Sri Lankan Batik / Spice Ring Pattern -->
+  <g opacity="0.07" stroke="#ffffff" stroke-width="1.5" fill="none">
+    <circle cx="300" cy="225" r="180" stroke-dasharray="8 6"/>
+    <circle cx="300" cy="225" r="140"/>
+    <circle cx="300" cy="225" r="210" stroke-dasharray="12 8"/>
+  </g>
+
+  <!-- Traditional Sri Lankan Clay Pot (Walanda / Athiliya) -->
+  <g filter="url(#dropShadow)" transform="translate(300, 225)">
+    <!-- Pot Outer Rim -->
+    <ellipse cx="0" cy="0" rx="190" ry="145" fill="url(#plateGrad)" stroke="#5e381d" stroke-width="6"/>
+    <ellipse cx="0" cy="-5" rx="170" ry="125" fill="#1f1007" stroke="#3d2110" stroke-width="3"/>
+    
+    <!-- Deep Goraka & Black Pepper Gravy Base -->
+    <ellipse cx="0" cy="0" rx="155" ry="110" fill="url(#gorakaGlaze)"/>
+
+    <!-- Fish Cubes (Kelawalla / Tuna) -->
+    <!-- Fish Cube 1 -->
+    <g transform="translate(-60, -35)">
+      <path d="M-40 -20 L30 -25 L45 25 L-25 35 Z" fill="url(#fishGlow)" stroke="#52311f" stroke-width="2"/>
+      <path d="M-40 -20 L-25 35 L-30 40 L-45 -15 Z" fill="#180c05"/>
+      <path d="M-15 -5 Q0 -2 15 -10" stroke="#ffaa00" stroke-width="1" opacity="0.4"/>
+      <circle cx="-10" cy="5" r="2" fill="#050302"/>
+      <circle cx="15" cy="10" r="1.5" fill="#050302"/>
+    </g>
+
+    <!-- Fish Cube 2 -->
+    <g transform="translate(45, -20)">
+      <path d="M-30 -25 L35 -15 L25 35 L-40 25 Z" fill="url(#fishGlow)" stroke="#52311f" stroke-width="2"/>
+      <circle cx="0" cy="5" r="2" fill="#050302"/>
+      <circle cx="-15" cy="-5" r="1.5" fill="#050302"/>
+      <circle cx="12" cy="15" r="2" fill="#050302"/>
+    </g>
+
+    <!-- Fish Cube 3 (Center Foreground) -->
+    <g transform="translate(-10, 20)">
+      <path d="M-45 -20 L45 -20 L35 35 L-35 35 Z" fill="url(#fishGlow)" stroke="#663e26" stroke-width="2"/>
+      <!-- Cracked black pepper & Goraka coating -->
+      <path d="M-30 0 Q0 10 30 0" stroke="#0f0703" stroke-width="4" fill="none" opacity="0.8"/>
+      <circle cx="-20" cy="10" r="2.5" fill="#080402"/>
+      <circle cx="5" cy="15" r="2" fill="#080402"/>
+      <circle cx="20" cy="8" r="2" fill="#080402"/>
+      <circle cx="-5" cy="-5" r="2.5" fill="#080402"/>
+    </g>
+
+    <!-- Fish Cube 4 (Top center) -->
+    <g transform="translate(0, -60)">
+      <path d="M-35 -15 L35 -15 L25 25 L-25 25 Z" fill="#201108" stroke="#4a2a17" stroke-width="2"/>
+      <circle cx="-10" cy="0" r="2" fill="#050302"/>
+      <circle cx="10" cy="5" r="2" fill="#050302"/>
+    </g>
+
+    <!-- Fresh Sri Lankan Curry Leaves (Karapincha) -->
+    <g transform="translate(-50, -10) rotate(-25)">
+      <path d="M0 0 Q15 -18 35 -10 Q18 5 0 0 Z" fill="#38b000"/>
+      <path d="M0 0 Q18 -5 35 -10" stroke="#70e000" stroke-width="1.2" fill="none"/>
+      <path d="M20 -2 Q35 -20 50 -12 Q35 -2 20 -2 Z" fill="#2d6a4f"/>
+    </g>
+
+    <g transform="translate(40, 25) rotate(35)">
+      <path d="M0 0 Q20 -15 40 -8 Q22 8 0 0 Z" fill="#52b788"/>
+      <path d="M0 0 Q20 -4 40 -8" stroke="#b7e4c7" stroke-width="1.2" fill="none"/>
+    </g>
+
+    <g transform="translate(-20, 55) rotate(15)">
+      <path d="M0 0 Q18 -12 36 -6 Q18 6 0 0 Z" fill="#40916c"/>
+    </g>
+
+    <!-- Sri Lankan Red Chili & Garlic Garnish -->
+    <!-- Red Chili -->
+    <g transform="translate(60, -45) rotate(45)">
+      <path d="M0 0 C15 -5, 35 -2, 50 15 C35 15, 15 8, 0 0 Z" fill="#d90429"/>
+      <path d="M0 0 L-6 -4" stroke="#38b000" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <!-- Sliced Garlic -->
+    <ellipse cx="-75" cy="20" rx="10" ry="7" fill="#fdf0d5" stroke="#e0cda9" stroke-width="1.5"/>
+    <ellipse cx="-85" cy="35" rx="9" ry="6" fill="#fdf0d5" stroke="#e0cda9" stroke-width="1.5"/>
+
+    <!-- Cinnamon stick -->
+    <g transform="translate(-100, -40) rotate(55)">
+      <rect x="0" y="0" width="12" height="65" rx="4" fill="#783d19" stroke="#4a250e" stroke-width="1.5"/>
+      <line x1="4" y1="2" x2="4" y2="63" stroke="#a0522d" stroke-width="1"/>
+    </g>
+
+    <!-- Aromatic Steam Swirls -->
+    <path d="M-40 -85 Q-20 -115 -45 -145" stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.4"/>
+    <path d="M10 -90 Q30 -120 5 -150" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.35"/>
+    <path d="M60 -80 Q80 -105 65 -135" stroke="#ffffff" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.3"/>
+  </g>
+
+  <!-- Special Badge -->
+  <g transform="translate(30, 30)">
+    <rect x="0" y="0" width="150" height="36" rx="18" fill="#e85d04" filter="url(#dropShadow)"/>
+    <text x="75" y="23" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="13" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">
+      SIGNATURE DISH
+    </text>
+  </g>
+
+  <!-- Weight / Time Pill -->
+  <g transform="translate(430, 30)">
+    <rect x="0" y="0" width="140" height="36" rx="18" fill="rgba(0,0,0,0.5)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+    <text x="70" y="23" font-family="'Poppins', sans-serif" font-weight="600" font-size="12" fill="#faa307" text-anchor="middle">
+      ⏱ 30-35 Mins • 500g
+    </text>
+  </g>
+</svg>

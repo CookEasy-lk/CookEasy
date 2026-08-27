@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <radialGradient id="riceBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#345444" />
+      <stop offset="100%" stop-color="#162e22" />
+    </radialGradient>
+    <radialGradient id="wokGrad" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="60%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </radialGradient>
+    <filter id="shadowWok" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="450" rx="24" fill="url(#riceBg)" />
+  
+  <g filter="url(#shadowWok)" transform="translate(300, 225)">
+    <!-- Cast Iron Wok / Bowl -->
+    <ellipse cx="0" cy="0" rx="190" ry="145" fill="url(#wokGrad)" stroke="#64748b" stroke-width="5"/>
+    
+    <!-- Fried Rice Mound -->
+    <ellipse cx="0" cy="0" rx="160" ry="115" fill="#fde047" opacity="0.95"/>
+    
+    <!-- Rice Grain Textures & Veggie Mix -->
+    <!-- Diced Carrots (Orange) -->
+    <rect x="-70" y="-40" width="10" height="7" rx="1.5" fill="#ea580c"/>
+    <rect x="-20" y="-60" width="9" height="6" rx="1.5" fill="#ea580c"/>
+    <rect x="40" y="-30" width="11" height="8" rx="1.5" fill="#ea580c"/>
+    <rect x="75" y="10" width="10" height="7" rx="1.5" fill="#ea580c"/>
+    <rect x="-35" y="20" width="9" height="7" rx="1.5" fill="#ea580c"/>
+    <rect x="15" y="45" width="10" height="7" rx="1.5" fill="#ea580c"/>
+    <rect x="-90" y="5" width="11" height="8" rx="1.5" fill="#ea580c"/>
+
+    <!-- Chopped Leeks & Spring Onions (Green) -->
+    <rect x="-50" y="-20" width="8" height="12" rx="1" fill="#16a34a" transform="rotate(25 -50 -20)"/>
+    <rect x="10" y="-45" width="7" height="14" rx="1" fill="#16a34a" transform="rotate(-15 10 -45)"/>
+    <rect x="60" y="-10" width="8" height="12" rx="1" fill="#15803d" transform="rotate(40 60 -10)"/>
+    <rect x="-10" y="0" width="8" height="13" rx="1" fill="#22c55e" transform="rotate(-30 -10 0)"/>
+    <rect x="35" y="25" width="9" height="12" rx="1" fill="#16a34a" transform="rotate(10 35 25)"/>
+    <rect x="-65" y="35" width="8" height="11" rx="1" fill="#15803d" transform="rotate(-45 -65 35)"/>
+    <rect x="0" y="60" width="8" height="13" rx="1" fill="#22c55e" transform="rotate(20 0 60)"/>
+
+    <!-- Golden Scrambled Egg Ribbons -->
+    <path d="M-80 -10 Q-50 10 -20 -15" stroke="#f59e0b" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M10 -15 Q40 5 80 -20" stroke="#f59e0b" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M-40 40 Q0 20 40 45" stroke="#f59e0b" stroke-width="8" stroke-linecap="round" fill="none"/>
+
+    <!-- Sweet Green Peas -->
+    <circle cx="-40" cy="-45" r="5.5" fill="#4ade80" stroke="#16a34a" stroke-width="1"/>
+    <circle cx="25" cy="-25" r="6" fill="#4ade80" stroke="#16a34a" stroke-width="1"/>
+    <circle cx="85" cy="-5" r="5" fill="#4ade80" stroke="#16a34a" stroke-width="1"/>
+    <circle cx="-15" cy="30" r="5.5" fill="#4ade80" stroke="#16a34a" stroke-width="1"/>
+    <circle cx="60" cy="40" r="6" fill="#4ade80" stroke="#16a34a" stroke-width="1"/>
+
+    <!-- Pepper Flecks -->
+    <circle cx="-30" cy="-5" r="1.5" fill="#334155"/>
+    <circle cx="5" cy="15" r="1.5" fill="#334155"/>
+    <circle cx="45" cy="-15" r="1.5" fill="#334155"/>
+    <circle cx="-55" cy="15" r="1.5" fill="#334155"/>
+
+    <!-- Steam -->
+    <path d="M-20 -70 Q0 -100 -20 -130" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.35"/>
+    <path d="M40 -75 Q60 -105 40 -135" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.35"/>
+  </g>
+
+  <!-- Product Tag -->
+  <g transform="translate(30, 30)">
+    <rect x="0" y="0" width="130" height="36" rx="18" fill="#16a34a"/>
+    <text x="65" y="23" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="13" fill="#ffffff" text-anchor="middle">
+      100% VEGETARIAN
+    </text>
+  </g>
+
+  <g transform="translate(440, 30)">
+    <rect x="0" y="0" width="130" height="36" rx="18" fill="rgba(0,0,0,0.5)"/>
+    <text x="65" y="23" font-family="'Poppins', sans-serif" font-weight="600" font-size="12" fill="#faa307" text-anchor="middle">
+      ⏱ 25-30 Mins
+    </text>
+  </g>
+</svg>

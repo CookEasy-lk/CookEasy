@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | CookEasy.lk Sri Lanka</title>
+  <meta name="description" content="Discover CookEasy Lanka's mission to make delicious homemade Sri Lankan meals easier, faster, and more accessible with pre-portioned meal kits." />
+  <link rel="icon" type="image/png" href="images/logo/logo.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-bar-item">
+        <i class="fas fa-sparkles"></i>
+        <span>Experience Sri Lanka's Modern Meal-Kit Revolution</span>
+      </div>
+      <div class="top-bar-item">
+        <i class="fas fa-tag"></i>
+        <span>First Order? Use code <strong>COOKEASY10</strong> for 10% OFF</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="header-sticky">
+    <div class="container navbar">
+      <a href="index.html" class="logo-brand">
+        <img src="images/logo/logo.png" alt="CookEasy.lk" class="logo-img" />
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Meal Kits</a>
+        <a href="index.html#how-it-works" class="nav-link">How It Works</a>
+        <a href="about.html" class="nav-link active">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="products.html" class="action-icon-btn" title="Search Meal Kits">
+          <i class="fas fa-search"></i>
+        </a>
+        <a href="cart.html" class="action-icon-btn" title="Shopping Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count-badge" id="cartCount" style="display: none;">0</span>
+        </a>
+        <a href="products.html" class="btn btn-primary">
+          <i class="fas fa-utensils"></i> ORDER NOW
+        </a>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="mobile-nav-drawer" id="mobileDrawer">
+    <nav class="mobile-nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Meal Kits</a>
+      <a href="index.html#how-it-works">How It Works</a>
+      <a href="about.html" class="active">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">My Cart</a>
+    </nav>
+    <a href="products.html" class="btn btn-primary btn-full">
+      <i class="fas fa-utensils"></i> ORDER NOW
+    </a>
+  </aside>
+
+  <!-- About Hero Section -->
+  <section class="about-hero">
+    <div class="container">
+      <span class="badge badge-orange" style="margin-bottom: 0.75rem;">OUR STORY &amp; PASSION</span>
+      <h1>Making Homemade Cooking Simple</h1>
+      <p>
+        “CookEasy makes homemade cooking simple by bringing fresh, measured and pre-portioned ingredients directly to your doorstep.”
+      </p>
+    </div>
+  </section>
+
+  <!-- Story & Concept Section -->
+  <section class="section">
+    <div class="container">
+      <div class="about-story-grid">
+        <div>
+          <span class="section-badge">Welcome to CookEasy Lanka</span>
+          <h2 class="section-title">Authentic Sri Lankan Cooking Without the Hassle</h2>
+          <p style="font-size: 1.05rem; margin-bottom: 1rem; color: var(--text-main);">
+            We believe that nothing brings people together quite like a freshly cooked, aromatic homemade meal. Yet in today's fast-paced world, finding time to plan recipes, navigate crowded supermarkets, chop mountains of vegetables, and measure exotic spices can turn dinner into a chore.
+          </p>
+          <p style="margin-bottom: 1.5rem;">
+            <strong>CookEasy.lk</strong> was founded in Colombo to bridge that gap. We take care of all the grocery shopping, cleaning, peeling, portioning, and spice balancing. You simply unpack the box, follow our easy recipe card, and cook a restaurant-quality meal in 20 to 40 minutes.
+          </p>
+          <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
+            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--primary-dark);">
+              <i class="fas fa-leaf" style="color: var(--primary-fresh);"></i> Farm Fresh Produce
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--primary-dark);">
+              <i class="fas fa-heart-pulse" style="color: var(--accent-orange);"></i> Zero MSG or Additives
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--primary-dark);">
+              <i class="fas fa-recycle" style="color: var(--primary-fresh);"></i> Sustainable Packaging
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <img src="images/ingredients/ingredients-spread.svg" alt="CookEasy Fresh Ingredients Spread" style="border-radius: var(--radius-xl); box-shadow: var(--shadow-lg);" />
+        </div>
+      </div>
+
+      <!-- Mission & Vision Cards -->
+      <div class="mission-vision-grid">
+        <div class="mv-card">
+          <i class="fas fa-bullseye"></i>
+          <h3>Our Mission</h3>
+          <p style="font-size: 1.1rem; color: var(--primary-dark); font-weight: 600; margin-top: 0.5rem;">
+            “To make delicious homemade meals easier, faster and more accessible.”
+          </p>
+          <p style="margin-top: 0.5rem;">
+            We empower every household in Sri Lanka to enjoy nutritious, stress-free cooking by removing the friction of meal planning and grocery preparation.
+          </p>
+        </div>
+
+        <div class="mv-card">
+          <i class="fas fa-eye"></i>
+          <h3>Our Vision</h3>
+          <p style="font-size: 1.1rem; color: var(--primary-dark); font-weight: 600; margin-top: 0.5rem;">
+            “To become Sri Lanka’s favourite ready-to-cook meal-kit brand.”
+          </p>
+          <p style="margin-top: 0.5rem;">
+            We envision a Sri Lanka where anyone—regardless of schedule or cooking experience—can prepare rich, authentic dishes with pride in their own kitchen.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who is CookEasy For? (Target Personas) -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Crafted For Your Lifestyle</span>
+        <h2 class="section-title">WHO IS COOKEASY DESIGNED FOR?</h2>
+        <p class="section-subtitle">Whether you are cooking for one or sharing dinner with loved ones</p>
+      </div>
+
+      <div class="audience-grid">
+        <div class="audience-card">
+          <i class="fas fa-briefcase"></i>
+          <h3>Busy Professionals</h3>
+          <p>Long working hours in Colombo? Skip oily takeouts and cook wholesome, nutritious hot meals in under 30 minutes without prepping.</p>
+        </div>
+
+        <div class="audience-card">
+          <i class="fas fa-graduation-cap"></i>
+          <h3>University Students</h3>
+          <p>Living away from home in Malabe or Colombo? Enjoy authentic mom-style curries with foolproof step-by-step instructions.</p>
+        </div>
+
+        <div class="audience-card">
+          <i class="fas fa-people-roof"></i>
+          <h3>Modern Families</h3>
+          <p>Feed your family fresh, additive-free food every evening with zero food waste and zero supermarket queues.</p>
+        </div>
+
+        <div class="audience-card">
+          <i class="fas fa-hat-chef"></i>
+          <h3>Cooking Enthusiasts</h3>
+          <p>Master intricate regional classics like Southern Fish Ambul Thiyal or Thai Green Curry with chef-measured specialty spices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Traditional Cooking vs CookEasy Comparison -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">The Smart Choice</span>
+        <h2 class="section-title">THE COOKEASY DIFFERENCE</h2>
+        <p class="section-subtitle">How CookEasy compares to traditional grocery shopping and cooking</p>
+      </div>
+
+      <div class="comparison-table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Traditional Cooking</th>
+              <th style="background-color: var(--primary-tint); color: var(--primary-dark);">CookEasy.lk Meal Kits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Grocery Shopping Time</strong></td>
+              <td>1 – 2 hours driving, parking, and queuing</td>
+              <td style="background-color: var(--primary-tint);"><strong>0 Minutes</strong> (Delivered to your door)</td>
+            </tr>
+            <tr>
+              <td><strong>Meal Preparation &amp; Chopping</strong></td>
+              <td>30 – 45 mins washing, peeling, measuring</td>
+              <td style="background-color: var(--primary-tint);"><strong>Pre-measured &amp; pre-cleaned</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Cooking Time</strong></td>
+              <td>45 – 60+ minutes</td>
+              <td style="background-color: var(--primary-tint);"><strong>20 – 35 minutes</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Food Waste</strong></td>
+              <td>High (unused half-vegetables, excess herbs)</td>
+              <td style="background-color: var(--primary-tint);"><strong>Zero Waste</strong> (Exact portions for 2)</td>
+            </tr>
+            <tr>
+              <td><strong>Recipe Guidance</strong></td>
+              <td>Guesswork or complex recipe blogs</td>
+              <td style="background-color: var(--primary-tint);"><strong>Foolproof cards + Video QR code</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="text-center" style="margin-top: 3.5rem;">
+        <a href="products.html" class="btn btn-primary btn-lg">
+          START COOKING TODAY <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html">
+            <img src="images/logo/logo.png" alt="CookEasy.lk" class="footer-logo-img" />
+          </a>
+          <p>“Everything You Need. Just Cook!” Sri Lanka’s favourite ready-to-cook meal kits delivered fresh to your doorstep.</p>
+          <div class="footer-social-links">
+            <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/___cook_easy_?igsh=MWdkcnNsdW53cTUxMQ==" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/94771234567" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://tiktok.com" target="_blank" class="social-btn" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Meal Kits Catalog</a>
+            <a href="index.html#how-it-works">How It Works</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact &amp; Hub</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Support &amp; Help</h4>
+          <div class="footer-links">
+            <a href="contact.html#faq">Frequently Asked Questions</a>
+            <a href="contact.html#coverage">Delivery Areas</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="checkout.html">Track Order</a>
+            <a href="contact.html">Terms &amp; Conditions</a>
+          </div>
+        </div>
+
+        <div class="footer-column footer-newsletter">
+          <h4>Get Delicious Updates!</h4>
+          <p>Subscribe for weekly recipes, new meal kit launches, and exclusive member discounts.</p>
+          <form class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Your email address..." required />
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 CookEasy Lanka (Pvt) Ltd. All Rights Reserved.</p>
+        <p>Crafted with pride in Sri Lanka 🇱🇰</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

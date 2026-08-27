@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meal Kits Catalog | CookEasy.lk Sri Lanka</title>
+  <meta name="description" content="Browse our complete collection of Sri Lankan and international ready-to-cook meal kits. Pre-portioned ingredients, measured spices, and easy recipe cards." />
+  <link rel="icon" type="image/png" href="images/logo/logo.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-bar-item">
+        <i class="fas fa-tag"></i>
+        <span>Use Coupon <strong>COOKEASY10</strong> for 10% OFF your first meal kit order!</span>
+      </div>
+      <div class="top-bar-item">
+        <i class="fas fa-truck"></i>
+        <span>Free delivery on orders over LKR 4,000</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="header-sticky">
+    <div class="container navbar">
+      <a href="index.html" class="logo-brand">
+        <img src="images/logo/logo.png" alt="CookEasy.lk" class="logo-img" />
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link active">Meal Kits</a>
+        <a href="index.html#how-it-works" class="nav-link">How It Works</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="about.html" class="action-icon-btn" title="About Us">
+          <i class="far fa-user"></i>
+        </a>
+        <a href="cart.html" class="action-icon-btn" title="View Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count-badge" id="cartCount" style="display: none;">0</span>
+        </a>
+        <a href="products.html" class="btn btn-primary">
+          <i class="fas fa-utensils"></i> ORDER NOW
+        </a>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="mobile-nav-drawer" id="mobileDrawer">
+    <nav class="mobile-nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Meal Kits</a>
+      <a href="index.html#how-it-works">How It Works</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">My Cart</a>
+    </nav>
+    <a href="products.html" class="btn btn-primary btn-full">
+      <i class="fas fa-utensils"></i> ORDER NOW
+    </a>
+  </aside>
+
+  <!-- Catalog Header Banner -->
+  <section class="catalog-header">
+    <div class="container">
+      <span class="badge badge-orange" style="margin-bottom: 0.75rem;">100% FRESH &amp; PRE-PORTIONED</span>
+      <h1>OUR DELICIOUS MEAL KITS</h1>
+      <p>Select your favourite dish, unpack fresh ingredients, and enjoy cooking at home in minutes.</p>
+    </div>
+  </section>
+
+  <!-- Filter & Search Toolbar -->
+  <div class="catalog-toolbar">
+    <div class="container">
+      <div class="toolbar-flex">
+        <!-- Live Search Box -->
+        <div class="search-box-wrap">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" id="catalogSearch" class="search-input" placeholder="Search by dish name, spice, or ingredient..." />
+          <button class="search-clear-btn" id="searchClearBtn" title="Clear search">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+
+        <!-- Sorting Dropdown -->
+        <div class="sort-select-wrap">
+          <label for="catalogSort" style="font-size: 0.85rem; font-weight: 700; color: var(--text-muted);">Sort By:</label>
+          <select id="catalogSort" class="sort-select">
+            <option value="popular">Most Popular</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="time">Cooking Time (Fastest)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Filter Pills Row -->
+      <div class="filter-pills-row" style="margin-top: 1rem;">
+        <button class="filter-pill active" data-filter="all">All Meal Kits</button>
+        <button class="filter-pill" data-filter="chicken"><i class="fas fa-drumstick-bite"></i> Chicken</button>
+        <button class="filter-pill" data-filter="vegetarian"><i class="fas fa-leaf"></i> Vegetarian</button>
+        <button class="filter-pill" data-filter="seafood"><i class="fas fa-fish"></i> Seafood</button>
+        <button class="filter-pill" data-filter="sri-lankan"><i class="fas fa-pepper-hot"></i> Sri Lankan</button>
+        <button class="filter-pill" data-filter="thai"><i class="fas fa-bowl-rice"></i> Thai</button>
+        <button class="filter-pill" data-filter="pasta"><i class="fas fa-utensils"></i> Pasta</button>
+        <button class="filter-pill" data-filter="under-1500"><i class="fas fa-tags"></i> Under LKR 1,500</button>
+        <button class="filter-pill" data-filter="under-30"><i class="far fa-clock"></i> 30 Mins or Less</button>
+      </div>
+
+      <!-- Counter feedback -->
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; font-size: 0.85rem; color: var(--text-muted);">
+        <span id="catalogCount">Loading meal kits...</span>
+        <span style="color: var(--primary-fresh); font-weight: 600;"><i class="fas fa-shield-halved"></i> 100% Satisfaction Guarantee</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Products Grid Section -->
+  <main class="section" style="padding-top: 2.5rem;">
+    <div class="container">
+      <div class="products-grid" id="productsCatalogGrid">
+        <!-- Injected dynamically by script.js -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Sourcing & Quality Strip -->
+  <section class="section section-alt" style="padding: 3.5rem 0;">
+    <div class="container">
+      <div class="features-8-grid" style="grid-template-columns: repeat(3, 1fr);">
+        <div class="feature-box">
+          <div class="feature-icon-wrap"><i class="fas fa-boxes-packing"></i></div>
+          <h3>Eco-Friendly Insulated Packs</h3>
+          <p>Delivered in temperature-controlled boxes that keep ingredients fresh and cool for hours.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap"><i class="fas fa-scale-balanced"></i></div>
+          <h3>Zero Food Waste</h3>
+          <p>Every ingredient is portioned to the gram. No unused spoiled veggies in your fridge.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap"><i class="fas fa-qrcode"></i></div>
+          <h3>Scan for Video Guides</h3>
+          <p>Every kit includes a scannable QR code linking to our chef’s 2-minute video walkthrough.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html">
+            <img src="images/logo/logo.png" alt="CookEasy.lk" class="footer-logo-img" />
+          </a>
+          <p>“Everything You Need. Just Cook!” Sri Lanka’s favourite ready-to-cook meal kits delivered fresh to your doorstep.</p>
+          <div class="footer-social-links">
+            <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/___cook_easy_?igsh=MWdkcnNsdW53cTUxMQ==" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/94771234567" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://tiktok.com" target="_blank" class="social-btn" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Meal Kits Catalog</a>
+            <a href="index.html#how-it-works">How It Works</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact &amp; Hub</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Support &amp; Help</h4>
+          <div class="footer-links">
+            <a href="contact.html#faq">Frequently Asked Questions</a>
+            <a href="contact.html#coverage">Delivery Areas</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="checkout.html">Track Order</a>
+            <a href="contact.html">Terms &amp; Conditions</a>
+          </div>
+        </div>
+
+        <div class="footer-column footer-newsletter">
+          <h4>Get Delicious Updates!</h4>
+          <p>Subscribe for weekly recipes, new meal kit launches, and exclusive member discounts.</p>
+          <form class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Your email address..." required />
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 CookEasy Lanka (Pvt) Ltd. All Rights Reserved.</p>
+        <p>Crafted with pride in Sri Lanka 🇱🇰</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

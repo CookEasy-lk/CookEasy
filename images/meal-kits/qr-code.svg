@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <rect width="240" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  
+  <!-- Corner 1 -->
+  <rect x="25" y="25" width="55" height="55" fill="#143e2b" rx="8"/>
+  <rect x="35" y="35" width="35" height="35" fill="#ffffff" rx="4"/>
+  <rect x="42" y="42" width="21" height="21" fill="#143e2b" rx="2"/>
+
+  <!-- Corner 2 -->
+  <rect x="160" y="25" width="55" height="55" fill="#143e2b" rx="8"/>
+  <rect x="170" y="35" width="35" height="35" fill="#ffffff" rx="4"/>
+  <rect x="177" y="42" width="21" height="21" fill="#143e2b" rx="2"/>
+
+  <!-- Corner 3 -->
+  <rect x="25" y="160" width="55" height="55" fill="#143e2b" rx="8"/>
+  <rect x="35" y="170" width="35" height="35" fill="#ffffff" rx="4"/>
+  <rect x="42" y="177" width="21" height="21" fill="#143e2b" rx="2"/>
+
+  <!-- Data Blocks -->
+  <rect x="95" y="25" width="15" height="15" fill="#143e2b"/>
+  <rect x="125" y="25" width="15" height="25" fill="#143e2b"/>
+  <rect x="95" y="55" width="25" height="15" fill="#143e2b"/>
+  <rect x="135" y="65" width="15" height="15" fill="#143e2b"/>
+  <rect x="25" y="95" width="15" height="25" fill="#143e2b"/>
+  <rect x="55" y="95" width="25" height="15" fill="#143e2b"/>
+  <rect x="25" y="135" width="20" height="15" fill="#143e2b"/>
+  <rect x="60" y="130" width="20" height="20" fill="#143e2b"/>
+  
+  <rect x="95" y="155" width="15" height="25" fill="#143e2b"/>
+  <rect x="125" y="165" width="25" height="15" fill="#143e2b"/>
+  <rect x="100" y="195" width="30" height="15" fill="#143e2b"/>
+  <rect x="145" y="195" width="15" height="20" fill="#143e2b"/>
+  <rect x="175" y="175" width="15" height="25" fill="#143e2b"/>
+  <rect x="200" y="165" width="15" height="15" fill="#143e2b"/>
+
+  <rect x="165" y="95" width="25" height="15" fill="#143e2b"/>
+  <rect x="200" y="105" width="15" height="25" fill="#143e2b"/>
+  <rect x="165" y="125" width="20" height="25" fill="#143e2b"/>
+
+  <!-- Center Logo Badge -->
+  <circle cx="120" cy="120" r="28" fill="#ffffff" stroke="#e85d04" stroke-width="3"/>
+  <circle cx="120" cy="120" r="23" fill="#143e2b"/>
+  <path d="M110 120 C110 128, 130 128, 130 120 Z" fill="#e85d04"/>
+  <ellipse cx="120" cy="119" rx="10" ry="2" fill="#faa307"/>
+  <circle cx="120" cy="112" r="2" fill="#52b788"/>
+</svg>

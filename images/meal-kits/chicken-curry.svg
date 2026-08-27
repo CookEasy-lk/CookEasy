@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <radialGradient id="curryBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2d523e" />
+      <stop offset="100%" stop-color="#142c1f" />
+    </radialGradient>
+    <radialGradient id="curryGravy" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#e85d04" />
+      <stop offset="40%" stop-color="#b03a02" />
+      <stop offset="85%" stop-color="#691e06" />
+      <stop offset="100%" stop-color="#451203" />
+    </radialGradient>
+    <radialGradient id="chickenPiece" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#d47a37" />
+      <stop offset="50%" stop-color="#9e4c19" />
+      <stop offset="100%" stop-color="#5c2607" />
+    </radialGradient>
+    <filter id="shadowCurry" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="450" rx="24" fill="url(#curryBg)" />
+  
+  <!-- Bowl and Curry -->
+  <g filter="url(#shadowCurry)" transform="translate(300, 225)">
+    <!-- White Ceramic Bowl Rim -->
+    <ellipse cx="0" cy="0" rx="185" ry="140" fill="#f4ede2" stroke="#dfd4c0" stroke-width="8"/>
+    <ellipse cx="0" cy="-3" rx="165" ry="120" fill="#ebe1ce" />
+    
+    <!-- Rich Golden Sri Lankan Chicken Curry Gravy -->
+    <ellipse cx="0" cy="0" rx="150" ry="105" fill="url(#curryGravy)"/>
+
+    <!-- Swirls of Coconut Milk -->
+    <path d="M-60 -20 Q-10 -50 40 -15 Q10 20 -40 10" stroke="#fff8e7" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.75"/>
+    <path d="M20 -35 Q60 -10 35 30" stroke="#fff8e7" stroke-width="4.5" stroke-linecap="round" fill="none" opacity="0.65"/>
+
+    <!-- Chicken Drumstick / Pieces -->
+    <!-- Piece 1 -->
+    <g transform="translate(-45, -15) rotate(-15)">
+      <path d="M-30 -20 Q20 -40 50 -10 Q50 30 -10 30 Q-40 20 -30 -20 Z" fill="url(#chickenPiece)" stroke="#78340d" stroke-width="2"/>
+      <ellipse cx="48" cy="-8" rx="8" ry="6" fill="#fef3c7"/>
+    </g>
+
+    <!-- Piece 2 -->
+    <g transform="translate(35, 10) rotate(20)">
+      <path d="M-35 -15 Q15 -35 45 -5 Q40 30 -15 25 Q-40 10 -35 -15 Z" fill="url(#chickenPiece)" stroke="#78340d" stroke-width="2"/>
+    </g>
+
+    <!-- Potato Chunks (Ala) -->
+    <ellipse cx="-55" cy="30" rx="22" ry="16" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+    <ellipse cx="20" cy="-45" rx="18" ry="14" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+
+    <!-- Fresh Herbs & Green Chili -->
+    <g transform="translate(-10, -5) rotate(40)">
+      <path d="M0 0 Q20 -15 40 -8 Q20 10 0 0 Z" fill="#22c55e"/>
+      <path d="M0 0 Q20 -4 40 -8" stroke="#86efac" stroke-width="1" fill="none"/>
+    </g>
+    <g transform="translate(50, -25) rotate(-30)">
+      <path d="M0 0 Q15 -10 30 -5 Q15 6 0 0 Z" fill="#15803d"/>
+    </g>
+    
+    <!-- Red Chilli Slices -->
+    <ellipse cx="-20" cy="-25" rx="6" ry="4" fill="#ef4444" stroke="#991b1b" stroke-width="1"/>
+    <circle cx="-20" cy="-25" r="1.5" fill="#fef08a"/>
+    <ellipse cx="60" cy="15" rx="6" ry="4" fill="#ef4444" stroke="#991b1b" stroke-width="1"/>
+
+    <!-- Steam -->
+    <path d="M-30 -75 Q-15 -105 -35 -135" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.35"/>
+    <path d="M30 -80 Q45 -110 25 -140" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.35"/>
+  </g>
+
+  <!-- Product Tag -->
+  <g transform="translate(30, 30)">
+    <rect x="0" y="0" width="130" height="36" rx="18" fill="#1b4d3e"/>
+    <text x="65" y="23" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="13" fill="#ffffff" text-anchor="middle">
+      BESTSELLER
+    </text>
+  </g>
+
+  <g transform="translate(440, 30)">
+    <rect x="0" y="0" width="130" height="36" rx="18" fill="rgba(0,0,0,0.5)"/>
+    <text x="65" y="23" font-family="'Poppins', sans-serif" font-weight="600" font-size="12" fill="#faa307" text-anchor="middle">
+      ⏱ 30-35 Mins
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CookEasy.lk | Fresh Ready-to-Cook Meal Kits in Sri Lanka</title>
+  <meta name="description" content="Shop fresh, pre-portioned ready-to-cook meal kits from CookEasy Lanka. Enjoy delicious Sri Lankan and international meals at home with easy step-by-step recipes." />
+  <meta name="keywords" content="meal kits Sri Lanka, ready to cook, cooking ingredients delivery Colombo, Fish Ambul Thiyal, Sri Lankan curry kit, dinner kit Colombo" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo/logo.png" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Inline Pop-in & Strong Radiant Glowing Greeting Styles -->
+  <style>
+    .animated-greeting {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: linear-gradient(135deg, rgba(29, 77, 56, 0.95) 0%, rgba(13, 40, 26, 0.95) 50%, rgba(29, 77, 56, 0.95) 100%);
+      border: 2px solid #faa307;
+      padding: 0.55rem 1.45rem;
+      border-radius: 9999px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      margin-bottom: 0.95rem;
+      width: fit-content;
+      transform-origin: left center;
+      animation: strongGreetingPopIn 1s cubic-bezier(0.34, 1.56, 0.64, 1) forwards,
+                 strongRadiantAura 2.5s ease-in-out infinite alternate;
+      box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5), 
+                  0 0 25px rgba(250, 163, 7, 0.6),
+                  inset 0 0 15px rgba(250, 163, 7, 0.2);
+      overflow: hidden;
+      cursor: default;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .animated-greeting:hover {
+      transform: translateY(-3px) scale(1.04);
+      box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.6), 
+                  0 0 35px rgba(250, 163, 7, 0.85),
+                  inset 0 0 20px rgba(250, 163, 7, 0.35);
+    }
+
+    /* Moving Laser Shimmer Light Sweep */
+    .greeting-shine-beam {
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), rgba(250, 163, 7, 0.6), transparent);
+      transform: skewX(-25deg);
+      animation: shimmerLightSweep 3.2s infinite ease-in-out 1s;
+      pointer-events: none;
+    }
+
+    .greeting-icon-sparkle {
+      color: #faa307;
+      font-size: 1.05rem;
+      animation: sparkleRotate 2.5s ease-in-out infinite alternate;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      filter: drop-shadow(0 0 8px rgba(250, 163, 7, 0.8));
+    }
+
+    .animated-greeting .greeting-time {
+      color: #ffffff;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-shadow: 0 0 14px rgba(255, 255, 255, 0.6);
+    }
+
+    .greeting-emoji {
+      display: inline-block;
+      font-size: 1.25rem;
+      animation: emojiFloating 2s ease-in-out infinite;
+      filter: drop-shadow(0 0 8px rgba(250, 163, 7, 0.7));
+    }
+
+    .greeting-separator {
+      color: rgba(250, 163, 7, 0.6);
+      font-weight: 900;
+    }
+
+    .animated-greeting .greeting-welcome {
+      color: #faa307;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-shadow: 0 0 15px rgba(250, 163, 7, 0.7), 0 0 30px rgba(232, 93, 4, 0.5);
+    }
+
+    /* Strong 3D Pop & Spring Elastic Entrance */
+    @keyframes strongGreetingPopIn {
+      0% {
+        opacity: 0;
+        transform: perspective(600px) rotateX(45deg) translateY(-40px) scale(0.3);
+        filter: blur(12px);
+      }
+      50% {
+        opacity: 1;
+        transform: perspective(600px) rotateX(-12deg) translateY(4px) scale(1.14);
+        filter: blur(0);
+      }
+      75% {
+        transform: perspective(600px) rotateX(5deg) translateY(-2px) scale(0.97);
+      }
+      100% {
+        opacity: 1;
+        transform: perspective(600px) rotateX(0deg) translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+
+    /* High-Impact Radiant Glowing Aura */
+    @keyframes strongRadiantAura {
+      0% {
+        border-color: #faa307;
+        box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5), 
+                    0 0 20px rgba(250, 163, 7, 0.5),
+                    inset 0 0 10px rgba(250, 163, 7, 0.15);
+      }
+      50% {
+        border-color: #ffd166;
+        box-shadow: 0 12px 35px -5px rgba(0, 0, 0, 0.6), 
+                    0 0 35px rgba(250, 163, 7, 0.85),
+                    0 0 50px rgba(232, 93, 4, 0.4),
+                    inset 0 0 18px rgba(255, 255, 255, 0.3);
+      }
+      100% {
+        border-color: #52b788;
+        box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5), 
+                    0 0 25px rgba(82, 183, 136, 0.65),
+                    inset 0 0 12px rgba(82, 183, 136, 0.2);
+      }
+    }
+
+    /* Continuous Shimmer Light Beam */
+    @keyframes shimmerLightSweep {
+      0% {
+        left: -120%;
+      }
+      40%, 100% {
+        left: 200%;
+      }
+    }
+
+    /* Floating Emoji */
+    @keyframes emojiFloating {
+      0%, 100% {
+        transform: translateY(0) scale(1) rotate(0deg);
+      }
+      50% {
+        transform: translateY(-4px) scale(1.18) rotate(10deg);
+      }
+    }
+
+    /* Sparkle Icon Rotation */
+    @keyframes sparkleRotate {
+      0% {
+        transform: scale(0.9) rotate(0deg);
+      }
+      100% {
+        transform: scale(1.2) rotate(35deg);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .animated-greeting {
+        font-size: 0.95rem;
+        padding: 0.45rem 1.1rem;
+        transform-origin: center center;
+        gap: 0.4rem;
+      }
+      .greeting-emoji {
+        font-size: 1.1rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .animated-greeting {
+        font-size: 0.85rem;
+        padding: 0.4rem 0.9rem;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Promotional Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-bar-item">
+        <i class="fas fa-tag"></i>
+        <span>Introductory Offer: <strong>10% OFF</strong> on First Order! Use code:</span>
+        <span class="top-bar-code">COOKEASY10</span>
+      </div>
+      <div class="top-bar-item">
+        <i class="fas fa-truck-fast"></i>
+        <span>Fast Delivery in Colombo &amp; Greater Suburbs</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="header-sticky">
+    <div class="container navbar">
+      <!-- Brand Logo -->
+      <a href="index.html" class="logo-brand">
+        <img src="images/logo/logo.png" alt="CookEasy.lk - Everything You Need. Just Cook!" class="logo-img" />
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="products.html" class="nav-link">Meal Kits</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Right Action Icons & CTA Button -->
+      <div class="nav-actions">
+        <a href="products.html" class="action-icon-btn" title="Search Meal Kits">
+          <i class="fas fa-search"></i>
+        </a>
+        <a href="about.html" class="action-icon-btn" title="My Account / About">
+          <i class="far fa-user"></i>
+        </a>
+        <a href="cart.html" class="action-icon-btn" title="Shopping Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count-badge" id="cartCount" style="display: none;">0</span>
+        </a>
+        <a href="products.html" class="btn btn-primary">
+          <i class="fas fa-utensils"></i> ORDER NOW
+        </a>
+        <!-- Hamburger Menu Button (Mobile) -->
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="mobile-nav-drawer" id="mobileDrawer">
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Meal Kits</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">My Cart</a>
+    </nav>
+    <a href="products.html" class="btn btn-primary btn-full">
+      <i class="fas fa-utensils"></i> ORDER NOW
+    </a>
+  </aside>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <!-- Dynamic Time-Based Greeting Banner at Top of Hero Section -->
+        <div class="animated-greeting hero-dynamic-greeting" id="dynamicGreeting">
+          <span class="greeting-icon-sparkle"><i class="fas fa-sparkles"></i></span>
+          <span class="greeting-time" id="greetingTimeText">Good Morning <span class="greeting-emoji">☀️</span></span>
+          <span class="greeting-separator">•</span>
+          <span class="greeting-welcome" id="greetingWelcomeText">Welcome to CookEasy Family!</span>
+          <span class="greeting-shine-beam"></span>
+        </div>
+
+        <div class="hero-badge-pill">
+          <i class="fas fa-sparkles"></i> SRI LANKA'S FAVOURITE MEAL KITS
+        </div>
+        <h1 class="hero-title">
+          Everything You Need.
+          <span>Just Cook!</span>
+        </h1>
+        <p class="hero-subhead">
+          Fresh ingredients. Perfectly portioned. Homemade goodness made easy.
+        </p>
+        <p class="hero-description">
+          Cook delicious Sri Lankan meals at home without the hassle of grocery shopping, measuring ingredients, or planning recipes.
+        </p>
+        <div class="hero-cta-group">
+          <a href="products.html" class="btn btn-primary btn-lg">
+            <i class="fas fa-shopping-bag"></i> SHOP MEAL KITS
+          </a>
+          <a href="#how-it-works" class="btn btn-outline-white btn-lg">
+            <i class="fas fa-play-circle"></i> HOW IT WORKS
+          </a>
+        </div>
+
+        <!-- 4 Supporting Highlights -->
+        <div class="hero-highlights">
+          <div class="hero-highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Fresh Ingredients</span>
+          </div>
+          <div class="hero-highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Pre-Portioned</span>
+          </div>
+          <div class="hero-highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Easy Recipes</span>
+          </div>
+          <div class="hero-highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Fast Delivery</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Intro Video Showcase -->
+      <div class="hero-visual-wrapper">
+        <div class="hero-visual-card hero-video-card">
+          <video 
+            id="heroIntroVideo" 
+            class="hero-intro-video" 
+            autoplay 
+            muted 
+            loop 
+            playsinline 
+            preload="auto"
+          >
+            <source src="videos/video3.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          
+          <div class="hero-video-badge">
+            <span class="hero-video-dot"></span>
+            <span>Intro Preview</span>
+          </div>
+
+          <button id="heroMuteToggle" class="hero-video-sound-btn" aria-label="Toggle Sound" title="Toggle Sound">
+            <i class="fas fa-volume-xmark" id="heroMuteIcon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Introductory Promotional Banner -->
+  <section class="promo-banner-section">
+    <div class="container">
+      <div class="promo-banner">
+        <div class="promo-banner-left">
+          <div class="promo-icon-circle">
+            <i class="fas fa-gift"></i>
+          </div>
+          <div class="promo-banner-text">
+            <h3>INTRODUCTORY OFFER! 10% OFF ON YOUR FIRST ORDER</h3>
+            <p>Experience the joy of effortless home cooking with freshly prepared ingredients.</p>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+          <div class="promo-banner-coupon">
+            <span>Coupon code:</span>
+            <code>COOKEASY10</code>
+          </div>
+          <a href="products.html" class="btn btn-secondary btn-sm">
+            SHOP NOW <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      <p style="text-align: right; font-size: 0.75rem; color: var(--text-light); margin-top: 0.35rem;">*T&amp;C Apply. Valid for new customers across Colombo &amp; suburbs.</p>
+    </div>
+  </section>
+
+  <!-- Featured Meal Kits Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Chef's Fresh Selection</span>
+        <h2 class="section-title">OUR DELICIOUS MEAL KITS</h2>
+        <p class="section-subtitle">Fresh ingredients. Real flavours. Ready to cook.</p>
+      </div>
+
+      <div class="products-grid" id="featuredMealKitsGrid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+
+      <div class="text-center" style="margin-top: 3.5rem;">
+        <a href="products.html" class="btn btn-secondary btn-lg">
+          VIEW ALL MEAL KITS <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QR Code Recipes & Ingredients Section -->
+  <section class="section qr-guide-section" id="recipe-qr">
+    <div class="container">
+      <div class="qr-guide-wrapper">
+        <div class="qr-guide-content">
+          <div class="qr-guide-badge">
+            <i class="fas fa-qrcode"></i> INSTANT RECIPE ACCESS
+          </div>
+          <h2 class="qr-guide-title">SCAN FOR RECIPES &amp; INGREDIENTS</h2>
+          <p class="qr-guide-description">
+            Scan this QR code to access complete cooking instructions, ingredient details, and essential tips.
+          </p>
+
+          <!-- Cooking Feature Badges -->
+          <div class="qr-feature-badges">
+            <div class="qr-feature-item">
+              <div class="qr-feature-icon"><i class="fas fa-book-open-reader"></i></div>
+              <div class="qr-feature-text">
+                <strong>Step-by-Step Guides</strong>
+                <span>Foolproof chef recipes</span>
+              </div>
+            </div>
+            <div class="qr-feature-item">
+              <div class="qr-feature-icon"><i class="fas fa-carrot"></i></div>
+              <div class="qr-feature-text">
+                <strong>Ingredient Details</strong>
+                <span>Fresh &amp; pre-portioned</span>
+              </div>
+            </div>
+            <div class="qr-feature-item">
+              <div class="qr-feature-icon"><i class="fas fa-lightbulb"></i></div>
+              <div class="qr-feature-text">
+                <strong>Essential Tips</strong>
+                <span>Perfect taste every time</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="qr-guide-visual">
+          <div class="qr-frame-card">
+            <div class="qr-frame-inner">
+              <img src="images/qr-code.png" alt="CookEasy QR Code - Scan for Recipes &amp; Ingredients" class="qr-guide-image" />
+              <div class="qr-scan-line"></div>
+            </div>
+            <div class="qr-frame-caption">
+              <i class="fas fa-camera"></i> Point your camera to scan
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Featured Spotlight Section (FISH AMBUL THIYAL) -->
+  <section class="section featured-special-section">
+    <div class="container">
+      <div class="special-product-grid">
+        <div class="special-product-media">
+          <img src="images/meal-kits/ambul-thiyal.jpg" alt="Fish Ambul Thiyal Ready to Cook Kit" class="special-product-image" />
+        </div>
+
+        <div class="special-product-info">
+          <span class="special-tag">⭐ SPECIAL FEATURED PRODUCT</span>
+          <h2 class="special-title">FISH AMBUL THIYAL – READY TO COOK KIT</h2>
+          <p class="special-subtitle">Authentic Southern Goraka Fish Curry in Clay Pot Style</p>
+          <p style="color: #d8f3dc; font-size: 1rem;">
+            Experience Sri Lanka's most cherished traditional fish curry. Sourced directly from local fisheries, pre-cleaned Kelawalla (Tuna) fish cubes with artisanal Goraka paste, black pepper, and fresh aromatics.
+          </p>
+
+          <div class="special-specs-grid">
+            <div class="spec-card">
+              <i class="fas fa-user-friends"></i>
+              <div class="spec-label">Servings</div>
+              <div class="spec-val">2 Persons</div>
+            </div>
+            <div class="spec-card">
+              <i class="fas fa-weight-hanging"></i>
+              <div class="spec-label">Net Weight</div>
+              <div class="spec-val">500 g</div>
+            </div>
+            <div class="spec-card">
+              <i class="far fa-clock"></i>
+              <div class="spec-label">Cooking Time</div>
+              <div class="spec-val">30–35 Mins</div>
+            </div>
+          </div>
+
+          <div class="special-price-row">
+            <span class="price-val">LKR 1,490</span>
+            <span class="price-unit">(Includes all pre-measured ingredients &amp; spices)</span>
+          </div>
+
+          <div class="special-cta-row">
+            <button class="btn btn-primary btn-lg" onclick="addToCart('fish-ambul-thiyal')">
+              <i class="fas fa-cart-plus"></i> ADD TO CART
+            </button>
+            <a href="product-details.html?id=fish-ambul-thiyal" class="btn btn-outline-white btn-lg">
+              <i class="fas fa-info-circle"></i> VIEW RECIPE DETAILS
+            </a>
+          </div>
+
+          <!-- QR Video Preview Box -->
+          <div class="qr-preview-box">
+            <img src="images/meal-kits/qr-code.svg" alt="Scan QR Code" class="qr-mini-thumb" />
+            <div class="qr-preview-text">
+              <strong>Scan QR for Cooking Video &amp; Recipe</strong>
+              Every CookEasy box features a QR code linking straight to our step-by-step video guide.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Cooking Experience Showcase -->
+  <section class="section video-showcase-section" id="cooking-video">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge"><i class="fas fa-video"></i> Cooking Experience</span>
+        <h2 class="section-title">SEE HOW EASY IT IS TO COOK</h2>
+        <p class="section-subtitle">Watch fresh ingredients turn into a delicious homemade meal in minutes</p>
+      </div>
+
+      <div class="video-showcase-wrapper">
+        <div class="video-player-container">
+          <video 
+            id="cookeasyVideoPlayer" 
+            class="cookeasy-video" 
+            autoplay 
+            muted 
+            playsinline
+            preload="auto"
+          >
+            <source src="videos/video1.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          
+          <div class="video-overlay-badge" id="videoStatusBadge">
+            <span class="video-pulse-dot"></span>
+            <span id="videoTitleText">Now Playing: Part 1 – Fresh Unpack &amp; Prep</span>
+          </div>
+
+          <div class="video-controls-overlay">
+            <button id="videoMuteToggle" class="video-control-btn" aria-label="Toggle Sound" title="Toggle Sound">
+              <i class="fas fa-volume-xmark" id="muteIcon"></i>
+            </button>
+            <button id="videoPlayToggle" class="video-control-btn" aria-label="Play or Pause" title="Play or Pause">
+              <i class="fas fa-pause" id="playIcon"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Video Sequence Indicators -->
+        <div class="video-playlist-bar">
+          <button class="playlist-step-btn active" id="pillVideo1" onclick="switchVideo(0)" type="button">
+            <div class="step-num-circle">1</div>
+            <div class="step-meta">
+              <strong>Part 1: Fresh Ingredients &amp; Prep</strong>
+              <span>video1.mp4 (Auto-playing)</span>
+            </div>
+            <i class="fas fa-play step-play-indicator"></i>
+          </button>
+
+          <div class="playlist-connector-line"></div>
+
+          <button class="playlist-step-btn" id="pillVideo2" onclick="switchVideo(1)" type="button">
+            <div class="step-num-circle">2</div>
+            <div class="step-meta">
+              <strong>Part 2: Cooking &amp; Plating</strong>
+              <span>video2.mp4 (Plays automatically after Part 1)</span>
+            </div>
+            <i class="fas fa-play step-play-indicator"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="section section-alt" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Simple &amp; Hassle-Free</span>
+        <h2 class="section-title">HOW IT WORKS</h2>
+        <p class="section-subtitle">Delicious homemade food in 3 simple steps</p>
+      </div>
+
+      <div class="steps-grid">
+        <!-- Step 1 -->
+        <div class="step-card">
+          <div class="step-number">STEP 01</div>
+          <div class="step-icon">
+            <i class="fas fa-box-open"></i>
+          </div>
+          <h3>01 – UNPACK</h3>
+          <p>Everything you need, neatly packed. Freshly cut vegetables, proteins, and pre-measured spice packs delivered in eco-friendly insulated packaging.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card">
+          <div class="step-number">STEP 02</div>
+          <div class="step-icon">
+            <i class="fas fa-fire-burner"></i>
+          </div>
+          <h3>02 – COOK</h3>
+          <p>Follow our simple step-by-step recipe card or scan the QR code for a quick 2-minute video walkthrough. No cooking experience required!</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card">
+          <div class="step-number">STEP 03</div>
+          <div class="step-icon">
+            <i class="fas fa-bowl-food"></i>
+          </div>
+          <h3>03 – ENJOY</h3>
+          <p>Enjoy piping-hot, delicious homemade Sri Lankan food in around 20–40 minutes. Share the goodness with family and friends.</p>
+        </div>
+      </div>
+
+      <!-- Horizontal Benefits Section -->
+      <div class="benefits-strip">
+        <div class="benefit-pill">
+          <i class="fas fa-stopwatch"></i>
+          <h4>SAVE TIME</h4>
+          <p>Cook a tasty meal in just 20–40 minutes.</p>
+        </div>
+        <div class="benefit-pill">
+          <i class="fas fa-store-slash"></i>
+          <h4>NO SHOPPING</h4>
+          <p>We deliver everything you need right to your door.</p>
+        </div>
+        <div class="benefit-pill">
+          <i class="fas fa-scale-balanced"></i>
+          <h4>PERFECT PORTIONS</h4>
+          <p>No waste. Just the right amount for 2 persons.</p>
+        </div>
+        <div class="benefit-pill">
+          <i class="fas fa-kitchen-set"></i>
+          <h4>EASY TO COOK</h4>
+          <p>Simple step-by-step foolproof instructions.</p>
+        </div>
+        <div class="benefit-pill">
+          <i class="fas fa-heart"></i>
+          <h4>MADE FOR YOU</h4>
+          <p>Fresh, wholesome and full of authentic flavour.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fast & Reliable Delivery Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Colombo &amp; Suburbs</span>
+        <h2 class="section-title">FAST &amp; RELIABLE DELIVERY</h2>
+        <p class="section-subtitle">Chilled, carefully sealed, and delivered on time</p>
+      </div>
+
+      <div class="delivery-process-grid">
+        <div class="delivery-card">
+          <div class="delivery-card-icon">
+            <i class="fas fa-mobile-screen-button"></i>
+          </div>
+          <h3>YOU ORDER</h3>
+          <p>“Choose your favourite meal kit online in seconds with flexible payment options.”</p>
+        </div>
+
+        <div class="delivery-card">
+          <div class="delivery-card-icon">
+            <i class="fas fa-boxes-packing"></i>
+          </div>
+          <h3>WE PREPARE</h3>
+          <p>“We prepare fresh ingredients, measured and packed with care in our hygienic kitchen.”</p>
+        </div>
+
+        <div class="delivery-card">
+          <div class="delivery-card-icon">
+            <i class="fas fa-motorcycle"></i>
+          </div>
+          <h3>WE DELIVER</h3>
+          <p>“Delivered to your doorstep, fresh and on time in temperature-safe insulated containers.”</p>
+        </div>
+      </div>
+
+      <div class="delivery-highlight-banner">
+        <div class="delivery-highlight-text">
+          <h3><i class="fas fa-location-dot"></i> Delivery in Colombo &amp; Suburbs – Fast &amp; On Time!</h3>
+          <p>Serving Colombo 01–15, Malabe, Rajagiriya, Battaramulla, Nugegoda, Dehiwala, Mount Lavinia, Maharagama, Thalawathugoda &amp; surrounding areas.</p>
+        </div>
+        <a href="products.html" class="btn btn-primary">
+          ORDER TODAY <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose CookEasy Feature Section (8 Cards) -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">The CookEasy Promise</span>
+        <h2 class="section-title">WHY CHOOSE COOKEASY?</h2>
+        <p class="section-subtitle">Designed to make everyday home cooking effortless and delicious</p>
+      </div>
+
+      <div class="features-8-grid">
+        <div class="feature-box">
+          <div class="feature-icon-wrap">🌿</div>
+          <h3>Fresh Ingredients</h3>
+          <p>Locally sourced vegetables, meats, and seafood delivered crisp and wholesome.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap">⏱</div>
+          <h3>Save Time</h3>
+          <p>No chopping, measuring, or meal prep. Go straight from box to stovetop.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap">🛒</div>
+          <h3>No Grocery Shopping</h3>
+          <p>Skip supermarket queues, crowded aisles, and out-of-stock ingredients.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap">⚖</div>
+          <h3>Perfect Portions</h3>
+          <p>Exactly the quantities you need for 2 hearty servings without leftovers.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap">👨‍🍳</div>
+          <h3>Easy Cooking</h3>
+          <p>Beginner-friendly recipes created by experienced Sri Lankan culinary chefs.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap">❤️</div>
+          <h3>Made with Love</h3>
+          <p>Packed with love, care, and the highest standards of kitchen hygiene.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap">♻</div>
+          <h3>Less Food Waste</h3>
+          <p>Eliminate discarded veggies and half-used spice jars from your pantry.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon-wrap">🍛</div>
+          <h3>Real Sri Lankan Flavours</h3>
+          <p>Authentic Ceylon spices, fresh curry leaves, and traditional village recipes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews / Testimonials -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Happy Home Cooks</span>
+        <h2 class="section-title">WHAT OUR CUSTOMERS SAY</h2>
+        <p class="section-subtitle">Real feedback from busy professionals and food lovers in Colombo</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="rating-stars">★★★★★</div>
+          <p class="testimonial-text">“The Fish Ambul Thiyal kit was unbelievable! It tasted just like the traditional pot my grandmother makes in Matara. Everything was perfectly portioned and the fish was ultra fresh.”</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">DS</div>
+            <div class="author-info">
+              <h4>Dilshan Senanayake</h4>
+              <span>Software Engineer, Colombo 04</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="rating-stars">★★★★★</div>
+          <p class="testimonial-text">“As a working mom, CookEasy has been a life saver. The kids loved the Creamy Chicken Pasta, and the Devilled Chicken has the exact spicy restaurant punch. Highly recommend!”</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RP</div>
+            <div class="author-info">
+              <h4>Rashmi Perera</h4>
+              <span>Banker, Rajagiriya</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="rating-stars">★★★★★</div>
+          <p class="testimonial-text">“No more wasting groceries! The Dhal and Chicken Curry kits take barely 30 minutes, and the video QR code makes following along so easy. Delivery was fast and chilled.”</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">KW</div>
+            <div class="author-info">
+              <h4>Kasun Wickramasinghe</h4>
+              <span>University Student, Malabe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand & Mission Column -->
+        <div class="footer-brand">
+          <a href="index.html">
+            <img src="images/logo/logo.png" alt="CookEasy.lk" class="footer-logo-img" />
+          </a>
+          <p>“Everything You Need. Just Cook!” Sri Lanka’s favourite ready-to-cook meal kits delivered fresh to your doorstep.</p>
+          <div class="footer-social-links">
+            <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/___cook_easy_?igsh=MWdkcnNsdW53cTUxMQ==" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/94771234567" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://tiktok.com" target="_blank" class="social-btn" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Meal Kits Catalog</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact &amp; Hub</a>
+          </div>
+        </div>
+
+        <!-- Customer Care -->
+        <div class="footer-column">
+          <h4>Support &amp; Help</h4>
+          <div class="footer-links">
+            <a href="contact.html#faq">Frequently Asked Questions</a>
+            <a href="contact.html#coverage">Delivery Areas</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="checkout.html">Track Order</a>
+            <a href="contact.html">Terms &amp; Conditions</a>
+          </div>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div class="footer-column footer-newsletter">
+          <h4>Get Delicious Updates!</h4>
+          <p>Subscribe for weekly recipes, new meal kit launches, and exclusive member discounts.</p>
+          <form class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Your email address..." required />
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>© 2026 CookEasy Lanka (Pvt) Ltd. All Rights Reserved.</p>
+        <p>Crafted with pride in Sri Lanka 🇱🇰</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
